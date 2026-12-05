@@ -1,6 +1,6 @@
 # Mantine SelectStepper Component
 
-<img alt="Mantine SelectStepper" src="https://github.com/gfazioli/mantine-select-stepper/blob/master/logo.jpeg" />
+<img alt="Mantine SelectStepper" src="https://mantine-extensions.vercel.app/images/mantine-select-stepper.jpeg" />
 
 <div align="center">
 
@@ -121,7 +121,3 @@ Open source thrives when those who benefit can give back—even a small monthly 
 Your help truly matters.
 
 💚 [Become a sponsor](https://github.com/sponsors/gfazioli?o=esc) today and help me keep this project reliable, up‑to‑date, and growing for everyone.
-
----
-
-https://github.com/user-attachments/assets/d430dd46-2da5-46e3-8dcd-73f666f8c6fe
