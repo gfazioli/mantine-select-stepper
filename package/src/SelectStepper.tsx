@@ -173,7 +173,7 @@ export interface SelectStepperBaseProps {
   /** Callback fired when navigation animation ends */
   onStepEnd?: () => void;
 
-  /** Component size, controls ActionIcon size and font size. Supports responsive values @default 'sm' */
+  /** Component size, controls the ActionIcon size. The font size of the content is not affected. Supports responsive values @default 'sm' */
   size?: StyleProp<MantineSize>;
 
   /** Orientation of the stepper. Supports responsive values @default 'horizontal' */
