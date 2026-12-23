@@ -31,6 +31,12 @@ The [Mantine SelectStepper](https://gfazioli.github.io/mantine-select-stepper/) 
 >
 > → [Demo and Documentation](https://gfazioli.github.io/mantine-select-stepper/) → [More Mantine Components](https://mantine-extensions.vercel.app/)
 
+## Video tutorial
+
+[![Add a stepper select to your form | Mantine Extensions Tutorial 24](https://i.ytimg.com/vi/lWqgcvFCKHE/maxresdefault.jpg)](https://www.youtube.com/watch?v=lWqgcvFCKHE)
+
+**Add a stepper select to your form** (2:28): install Select Stepper, let a hotel guest choose how long the breakfast egg is boiled, tie the stepper to a form with getInputProps, draw each step with its name and its minutes, skip a delivery time that is full, move through the steps with the keyboard, follow the setting for less motion, and see when a SegmentedControl or a Select fits better. More in the [Mantine Extensions Tutorials](https://www.youtube.com/playlist?list=PLdYqZHmBU1Bk) playlist.
+
 ## Key Features
 
 - **Swipe/Touch gestures** — native pointer events for mobile navigation
